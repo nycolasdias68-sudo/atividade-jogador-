@@ -1,0 +1,58 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package javaapplication;
+
+
+import javax.swing.JOptionPane;
+
+/**
+ *
+ * @author Aluno
+ */
+public class JavaApplication {
+
+    /**
+     * @param args the command line arguments
+     */
+   public static void main(String[] args) {
+       String nome = JOptionPane.showInputDialog(
+    null,
+            "Digite o nome do jogador:"
+        );
+    int pontuacaoTotal = 0;
+
+    for (int partida = 1; partida <= 3; partida++) { 
+        
+    String valor = JOptionPane.showInputDialog(
+    null,
+          "Digite a pontuação da partida " + partida + ":"
+                                          );
+    
+    int pontuacao = Integer.parseInt(valor);
+        pontuacaoTotal = pontuacaoTotal + pontuacao;
+        }
+
+        if (pontuacaoTotal >= 100) {
+
+    JOptionPane.showMessageDialog(
+    null,
+                "Nome do jogador: " + nome
+              + "\nPontuação total: " + pontuacaoTotal
+              + "\nJOGADOR APROVADO!"
+                                  );
+     
+    } 
+        
+        else {
+            
+    JOptionPane.showMessageDialog(
+    null,
+            "Nome do jogador: " + nome
+          + "\nPontuação total: " + pontuacaoTotal
+          + "\nJOGADOR REPROVADO!"
+                                  );
+        }
+    }
+}
